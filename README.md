@@ -4,6 +4,8 @@ A tiny Node.js CLI that synthesizes R2D2-style chirps, warbles, and beeps, then 
 
 Uses macOS `afplay` and Node's standard library only — no npm dependencies.
 
+Licensed under the [Apache License 2.0](LICENSE).
+
 ## Requirements
 
 - Node.js 18+
